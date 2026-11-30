@@ -104,20 +104,20 @@ All assignments are turned in using D2L as a PDF and/or Jupyter notebook.
 
 | Day    | Topic                                                | Assignments                                                      |
 | ------ | ---------------------------------------------------- | ---------------------------------------------------------------- |
-| 24 Nov | Student Presentations                                |  [HW 4], [Final Project Feedback](https://carlnotsagan.github.io/ast400a/assignments/feedback_on_final_reports.html),  Due to D2L and referees, **Nov. 23.**, 2026 End of day                                                             |
+| 24 Nov | Student Presentations                                | [Final Project Feedback](https://carlnotsagan.github.io/ast400a/assignments/feedback_on_final_reports.html),  Due to D2L and referees, **Nov. 23.**, 2026 End of day                                                             |
 | 26 Nov | Thanksgiving recess - **No Class**                   |      |
 
 ## Week 15
 
 | Day    | Topic                                                | Assignments                                                      |
 | ------ | ---------------------------------------------------- | ---------------------------------------------------------------- |
-| 1 Dec  | Student Presentations                                |                                                                  |
+| 1 Dec  | Student Presentations                                |  **Optional** [HW 4](assignments/hw4.md), Due to D2L, **before** class Dec. 8.                |
 | 3 Dec  | Student Presentations                                |                                                                  |
 
 ## Week 16
 
 | Day    | Topic                                                | Assignments                                                      |
 | ------ | ---------------------------------------------------- | ---------------------------------------------------------------- |
-| 8 Dec  | Student Presentations                                | [HW 4], [Final Project Report](https://carlnotsagan.github.io/ast400a/assignments/project_report_grading_rubric.html), Due to D2L, End of day                 |
+| 8 Dec  | Student Presentations                                | [HW 4](assignments/hw4.md) (before class), [Final Project Report](https://carlnotsagan.github.io/ast400a/assignments/project_report_grading_rubric.html), Due to D2L, End of day                 |
 |        |                                                      |                                                                  |
 
