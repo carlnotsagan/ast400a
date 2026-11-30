@@ -1,8 +1,8 @@
 # Homework 4 (Optional)
 
-_AST400A - Theoretical Astrophysics - Fall 2025, Steward Observatory_
+_AST400A - Theoretical Astrophysics - Fall 2026, Steward Observatory_
 
-**Due Tue. Dec. 9, 12:30p (before class)**
+**Due Tue. Dec. 8, 11:00a (before class)**
 
 -
 
@@ -17,14 +17,14 @@ Chapters: [HKT](https://arizona-ua.primo.exlibrisgroup.com/permalink/01UA_INST/1
 --
 
 
-1. **Total: (50 points)** - **Core Collapse** - Assume the collapse of a 1.2$M_{\odot}$  core from an initial density of $\rho_{i}=10^{9} \ (\rm{g \ cm}^{-3})$ to a final density $\rho_{f}=10^{15} \ (\rm{g \ cm}^{-3})$.
+1. **Total: (50 points)** - **<span style="color:#82a02e">Fade into $U$</span>** - Assume the collapse of a 1.2$M_{\odot}$  core from an initial density of $\rho_{i}=10^{9} \ (\rm{g \ cm}^{-3})$ to a final density $\rho_{f}=10^{15} \ (\rm{g \ cm}^{-3})$.
     * (**a**) - Compute the gravitational potential energy released in the collapse. **(20 points)** 
     * (**b**) - Compute the total energy released by the Sun $\tau_{\rm{MS}}\sim10^{10} \ (\rm{yr})$ and $L=L_{\odot}=\rm{constant}$. **(10 points)**
     * (**c**) - Compute the timescale for core-collapse using $\rho_{i}$ and the dynamical timescale $\tau_{\rm{dyn}}=1/2(G\rho)^{-1/2}$. **(10 points)**
     * (**d**) - In a few sentences, qualitatively compare the two energy values computed and the difference in timescales, as well as briefly explain where all the energy goes for the core-collapse case. **(10 points)** 
 
     
-2. **Total: (40 points)** - **Observational Properties of Massive Stars** - Consider the mass loss prescription for hot O and B stars from ([Vink et al. 2000](https://ui.adsabs.harvard.edu/abs/2000A&A...362..295V/abstract)):
+2. **Total: (40 points)** - **<span style="color:#5580ed">OBi-Wind KenOBi</span>** - Consider the mass loss prescription for hot O and B stars from ([Vink et al. 2000](https://ui.adsabs.harvard.edu/abs/2000A&A...362..295V/abstract)):
 $$
 \textrm{log} \left ( \frac{\dot{M}}{M_{\odot}\rm{yr}^{-1}} \right ) = -6.7 + 2.2 \ \textrm{log} \left ( \frac{L}{10^{5}L_{\odot}} \right)  - 1.3 \  \textrm{log}\left ( \frac{M}{30M_{\odot}} \right) - 1.2~\textrm{log}\left ( \frac{v_{\infty}/v_{\rm{esc}}}{2.0} \right )~, 
 $$
@@ -40,7 +40,7 @@ $$
  * (**d**) - Based on the above result, **describe** if this star will likely become a red supergiant or not include at least one reason that you came to this conclusion. **(10 points)**
  
 
-3. **Total: (30 points)** - **Early stages of evolution and the mainsequence phase** - Conceptual questions from Pols Chapter 9. Respond in a few sentences.
+3. **Total: (30 points)** - **<span style="color:#d6ae42">Dots & (Forbidden)Lines</span>** - Conceptual questions from Pols Chapter 9. Respond in a few sentences.
     * (**a**) - What is the Hayashi line? Why is it a line, in other words: why is there a whole range of possible luminosities for a star of a certain mass on the HL? **(10 points)**
     * (**b**) - Why do no stars exist with a temperature cooler than that of the HL? What happens if a star would cross over to the cool side of the HL? **(10 points)**
     * (**c**) - Why is there a mass-luminosity relation for ZAMS stars? (In other words, why is there a unique luminosity for a star of a certain mass?) **(5 points)**
@@ -48,7 +48,7 @@ $$
 
     
     
-4. **Total: (30 points)** - **Wolf-Rayet Stars** - Produce a stellar model using MESA-Web [here](http://user.astro.wisc.edu/~townsend/static.php?ref=mesa-web-submit) of initial mass between 40 $M_{\odot}$ to 100 $M_{\odot}$. **Keep your stopping condition to iron core collapse (default)** - We will try to at least evolve the model to He-dep. Sometimes a non-UA email works better.
+4. **Total: (30 points)** - **<span style="color:#725ddd">Leave your H-envelope at the door</span>** - Produce a stellar model using MESA-Web [here](http://user.astro.wisc.edu/~townsend/static.php?ref=mesa-web-submit) of initial mass between 40 $M_{\odot}$ to 100 $M_{\odot}$. **Keep your stopping condition to iron core collapse (default)** - We will try to at least evolve the model to He-dep. Sometimes a non-UA email works better.
 <br>
 **Note**: If you have issues for your choice of mass, change to a different initial mass. 
 <br> 
